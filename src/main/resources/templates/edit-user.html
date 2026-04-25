@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Редактировать пользователя</title>
+</head>
+<body>
+<h2>Редактирование пользователя</h2>
+<form th:action="@{/users/update}" method="post">
+    <input type="hidden" name="id" th:value="${user.id}"/>
+    <label>Имя: <input type="text" name="name" th:value="${user.name}" required/></label><br>
+    <label>Email: <input type="email" name="email" th:value="${user.email}"/></label><br>
+    <label>Возраст: <input type="number" name="age" th:value="${user.age}"/></label><br>
+    <button type="submit">Обновить</button>
+    <a th:href="@{/users}">Отмена</a>
+</form>
+</body>
+</html>

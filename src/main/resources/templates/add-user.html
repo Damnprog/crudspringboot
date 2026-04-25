@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Добавить пользователя</title>
+</head>
+<body>
+<h2>Добавить пользователя</h2>
+<form th:action="@{/users/add}" method="post">
+    <label>Имя: <input type="text" name="name" required/></label><br>
+    <label>Email: <input type="email" name="email"/></label><br>
+    <label>Возраст: <input type="number" name="age"/></label><br>
+    <button type="submit">Сохранить</button>
+    <a th:href="@{/users}">Отмена</a>
+</form>
+</body>
+</html>
